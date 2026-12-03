@@ -1,0 +1,1375 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ikkinchi Jahon Urushi — Tarixiy Ensiklopediya</title>
+    <meta
+      name="description"
+      content="Ikkinchi jahon urushi (1939–1945) va uning asosiy kelib chiqish sabablari haqida oʻzbek tilidagi qora fonli zamonaviy ensiklopediya."
+    />
+    <meta property="og:title" content="Ikkinchi Jahon Urushi — Tarixiy Ensiklopediya" />
+    <meta
+      property="og:description"
+      content="Ikkinchi jahon urushi (1939–1945) va uning asosiy kelib chiqish sabablari haqida oʻzbek tilidagi qora fonli zamonaviy ensiklopediya."
+    />
+    <meta property="og:type" content="article" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-canvas: #07080a;
+        --bg-surface: #0f1115;
+        --bg-elevated: #15181e;
+        --border-hairline: #23262e;
+        --border-strong: #343844;
+        --text-primary: #f1eee7;
+        --text-body: #c9c7c0;
+        --text-muted: #8a8d96;
+        --accent-gold: #d2ae5c;
+        --accent-gold-hover: #e5c678;
+        --accent-crimson: #c95848;
+        --font-display: 'Playfair Display', Georgia, serif;
+        --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+        --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+        --ease-settle: cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        background-color: var(--bg-canvas);
+        color: var(--text-body);
+        font-family: var(--font-body);
+        font-size: 16px;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+        }
+      }
+
+      body {
+        margin: 0;
+        background-color: var(--bg-canvas);
+        color: var(--text-body);
+        line-height: 1.72;
+        letter-spacing: 0.01em;
+        overflow-x: hidden;
+      }
+
+      a {
+        color: var(--accent-gold);
+        text-decoration: none;
+        transition: color 160ms var(--ease-settle);
+      }
+
+      a:hover {
+        color: var(--accent-gold-hover);
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+
+      a:focus-visible,
+      button:focus-visible,
+      label:focus-visible,
+      summary:focus-visible {
+        outline: 2px solid var(--accent-gold);
+        outline-offset: 3px;
+        border-radius: 3px;
+      }
+
+     
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        background-color: rgba(7, 8, 10, 0.92);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .header-inner {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 0.65rem 1.25rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 2rem;
+      }
+
+      .brand-wordmark {
+        font-family: var(--font-display);
+        font-size: 1.15rem;
+        font-weight: 600;
+        color: var(--text-primary);
+        white-space: nowrap;
+        flex-shrink: 0;
+        letter-spacing: -0.01em;
+      }
+
+      .brand-wordmark:hover {
+        color: var(--text-primary);
+        text-decoration: none;
+      }
+
+      .top-nav {
+        display: none;
+        align-items: center;
+        gap: 1.75rem;
+      }
+
+      .top-nav a {
+        color: var(--text-muted);
+        font-size: 0.875rem;
+        font-weight: 500;
+        white-space: nowrap;
+        flex-shrink: 0;
+        padding: 0.25rem 0;
+      }
+
+      .top-nav a:hover {
+        color: var(--text-primary);
+        text-decoration: underline;
+        text-underline-offset: 6px;
+      }
+
+      .header-cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 40px;
+        padding: 0.45rem 1rem;
+        background-color: var(--bg-elevated);
+        border: 1px solid var(--border-strong);
+        border-radius: 6px;
+        color: var(--text-primary);
+        font-size: 0.8125rem;
+        font-weight: 600;
+        white-space: nowrap;
+        flex-shrink: 0;
+        transition:
+          background-color 160ms var(--ease-settle),
+          border-color 160ms var(--ease-settle);
+      }
+
+      .header-cta:hover {
+        background-color: #1c2028;
+        border-color: var(--accent-gold);
+        color: var(--accent-gold-hover);
+        text-decoration: none;
+      }
+
+
+      .wiki-container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 1.5rem 1.25rem 4rem;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+          'head'
+          'lead'
+          'infobox'
+          'toc'
+          'body';
+        gap: 1.75rem;
+      }
+
+
+      .article-head {
+        grid-area: head;
+        padding-bottom: 1.25rem;
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .article-meta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 0.8125rem;
+        color: var(--text-muted);
+        margin-bottom: 0.75rem;
+      }
+
+      .article-title {
+        font-family: var(--font-display);
+        font-size: clamp(2rem, 4.5vw, 3.35rem);
+        font-weight: 600;
+        line-height: 1.12;
+        color: var(--text-primary);
+        margin: 0 0 0.75rem;
+        text-wrap: balance;
+        letter-spacing: -0.015em;
+      }
+
+      .article-subtitle {
+        font-size: 1.05rem;
+        line-height: 1.6;
+        color: var(--text-muted);
+        max-width: 68ch;
+        margin: 0;
+      }
+
+      /* Lead Intro */
+      .article-lead {
+        grid-area: lead;
+        max-width: 72ch;
+      }
+
+      .drop-cap::first-letter {
+        font-family: var(--font-display);
+        font-size: 3.4rem;
+        font-weight: 600;
+        line-height: 0.85;
+        float: left;
+        margin-right: 0.65rem;
+        margin-top: 0.25rem;
+        color: var(--accent-gold);
+      }
+
+      .article-lead p {
+        margin: 0 0 1.15rem;
+        font-size: 1.035rem;
+        color: var(--text-body);
+      }
+
+      .article-lead p:last-child {
+        margin-bottom: 0;
+      }
+
+      strong {
+        color: var(--text-primary);
+        font-weight: 600;
+      }
+
+      /* Wiki Infobox */
+      .wiki-infobox {
+        grid-area: infobox;
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: 8px;
+        overflow: hidden;
+        align-self: start;
+      }
+
+      .infobox-title {
+        background-color: var(--bg-elevated);
+        border-bottom: 1px solid var(--border-hairline);
+        padding: 0.9rem 1.15rem;
+        text-align: center;
+      }
+
+      .infobox-title h2 {
+        font-family: var(--font-display);
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: var(--text-primary);
+        margin: 0 0 0.2rem;
+      }
+
+      .infobox-years {
+        font-family: var(--font-mono);
+        font-variant-numeric: tabular-nums;
+        font-size: 0.8125rem;
+        color: var(--accent-gold);
+      }
+
+      .media-frame {
+        position: relative;
+        background: linear-gradient(145deg, #12141a 0%, #0b0c0f 100%);
+        overflow: hidden;
+      }
+
+      .infobox-media {
+        aspect-ratio: 16 / 9;
+        border-bottom: 1px solid var(--border-hairline);
+      }
+
+      .media-frame img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .infobox-caption {
+        padding: 0.65rem 1.15rem;
+        font-size: 0.78rem;
+        line-height: 1.45;
+        color: var(--text-muted);
+        border-bottom: 1px solid var(--border-hairline);
+        font-style: italic;
+      }
+
+      .infobox-list {
+        margin: 0;
+        padding: 0.25rem 0;
+      }
+
+      .infobox-row {
+        display: grid;
+        grid-template-columns: 112px minmax(0, 1fr);
+        gap: 0.75rem;
+        padding: 0.65rem 1.15rem;
+        border-bottom: 1px solid var(--border-hairline);
+        font-size: 0.84rem;
+        line-height: 1.5;
+      }
+
+      .infobox-row:last-child {
+        border-bottom: none;
+      }
+
+      .infobox-row dt {
+        color: var(--text-muted);
+        font-weight: 600;
+      }
+
+      .infobox-row dd {
+        margin: 0;
+        color: var(--text-body);
+      }
+
+      .mono-num {
+        font-family: var(--font-mono);
+        font-variant-numeric: tabular-nums;
+        font-size: 0.86em;
+      }
+
+      .date-marker {
+        color: var(--accent-crimson);
+        font-weight: 600;
+      }
+
+      /* Wiki Table of Contents (Pure HTML+CSS Responsive Accordion -> Sticky Rail) */
+      .wiki-toc {
+        grid-area: toc;
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: 8px;
+        padding: 0.9rem 1.15rem;
+        scroll-margin-top: 72px;
+      }
+
+      .toc-checkbox {
+        position: absolute;
+        opacity: 0;
+        width: 1px;
+        height: 1px;
+        pointer-events: none;
+      }
+
+      .toc-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 44px;
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--text-primary);
+        cursor: pointer;
+        user-select: none;
+      }
+
+      .toc-chevron {
+        color: var(--accent-gold);
+        font-size: 0.95rem;
+        transition: transform 180ms var(--ease-settle);
+      }
+
+      .toc-checkbox:checked + .toc-list {
+        display: block;
+      }
+
+      .toc-header:has(+ .toc-checkbox:checked) .toc-chevron {
+        transform: rotate(180deg);
+      }
+
+      .toc-list {
+        display: none;
+        list-style: none;
+        margin: 0.5rem 0 0;
+        padding: 0.65rem 0 0;
+        border-top: 1px solid var(--border-hairline);
+      }
+
+      .toc-list li {
+        margin: 0;
+      }
+
+      .toc-list a {
+        display: flex;
+        align-items: baseline;
+        gap: 0.5rem;
+        min-height: 40px;
+        padding: 0.35rem 0.4rem;
+        border-radius: 4px;
+        color: var(--text-body);
+        font-size: 0.875rem;
+        line-height: 1.4;
+      }
+
+      .toc-list a:hover {
+        background-color: var(--bg-elevated);
+        color: var(--accent-gold-hover);
+        text-decoration: none;
+      }
+
+      .toc-num {
+        font-family: var(--font-mono);
+        font-variant-numeric: tabular-nums;
+        font-size: 0.78rem;
+        color: var(--text-muted);
+        flex-shrink: 0;
+      }
+
+      .toc-sub {
+        list-style: none;
+        margin: 0;
+        padding: 0 0 0.25rem 1.25rem;
+      }
+
+      .toc-sub a {
+        color: var(--text-muted);
+        font-size: 0.83rem;
+        min-height: 36px;
+      }
+
+      /* Main Article Body */
+      .article-body {
+        grid-area: body;
+        min-width: 0;
+        max-width: 72ch;
+      }
+
+      .wiki-section {
+        padding-top: 2.25rem;
+        margin-top: 2.25rem;
+        border-top: 1px solid var(--border-hairline);
+        scroll-margin-top: 76px;
+      }
+
+      .wiki-section:first-child {
+        margin-top: 0;
+        padding-top: 0.5rem;
+        border-top: none;
+      }
+
+      .wiki-section h2 {
+        font-family: var(--font-display);
+        font-size: clamp(1.5rem, 2.8vw, 2.05rem);
+        font-weight: 600;
+        line-height: 1.22;
+        color: var(--text-primary);
+        margin: 0 0 1rem;
+        text-wrap: balance;
+      }
+
+      .wiki-section h3 {
+        font-family: var(--font-body);
+        font-size: 1.15rem;
+        font-weight: 600;
+        line-height: 1.35;
+        color: var(--text-primary);
+        margin: 2rem 0 0.65rem;
+        scroll-margin-top: 76px;
+      }
+
+      .wiki-section p {
+        margin: 0 0 1.15rem;
+      }
+
+      .wiki-section ul {
+        margin: 0 0 1.35rem;
+        padding-left: 1.35rem;
+      }
+
+      .wiki-section li {
+        margin-bottom: 0.55rem;
+      }
+
+      .wiki-section li::marker {
+        color: var(--accent-gold);
+      }
+
+      /* Editorial Pull Quote (No thick left accent bar; clean hairline top & bottom) */
+      .pull-quote {
+        margin: 2.25rem 0;
+        padding: 1.5rem 0;
+        border-top: 1px solid var(--border-strong);
+        border-bottom: 1px solid var(--border-strong);
+      }
+
+      .pull-quote blockquote {
+        margin: 0 0 0.65rem;
+        font-family: var(--font-display);
+        font-style: italic;
+        font-size: clamp(1.2rem, 2.2vw, 1.45rem);
+        line-height: 1.45;
+        color: var(--text-primary);
+      }
+
+      .pull-quote figcaption {
+        font-size: 0.84rem;
+        color: var(--text-muted);
+      }
+
+      /* Archival Figures */
+      .wiki-figure {
+        margin: 2rem 0;
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: 8px;
+        overflow: hidden;
+      }
+
+      .wiki-figure .media-frame {
+        aspect-ratio: 4 / 3;
+      }
+
+      .wiki-figure figcaption {
+        padding: 0.8rem 1.1rem;
+        font-size: 0.84rem;
+        line-height: 1.5;
+        color: var(--text-muted);
+        border-top: 1px solid var(--border-hairline);
+      }
+
+      .fig-index {
+        color: var(--text-primary);
+        font-weight: 600;
+        font-style: normal;
+      }
+
+      /* Main Causes Structured Matrix */
+      .causes-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1rem;
+        margin: 1.5rem 0 2rem;
+      }
+
+      .cause-card {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: 8px;
+        padding: 1.25rem;
+        transition: border-color 180ms var(--ease-settle);
+      }
+
+      .cause-card:hover {
+        border-color: var(--border-strong);
+      }
+
+      .cause-card-kicker {
+        font-family: var(--font-mono);
+        font-variant-numeric: tabular-nums;
+        font-size: 0.78rem;
+        color: var(--accent-gold);
+        margin-bottom: 0.35rem;
+      }
+
+      .cause-card h4 {
+        font-size: 1.05rem;
+        font-weight: 600;
+        color: var(--text-primary);
+        margin: 0 0 0.5rem;
+      }
+
+      .cause-card p {
+        font-size: 0.92rem;
+        line-height: 1.6;
+        margin: 0;
+        color: var(--text-body);
+      }
+
+      /* Wiki Data Table */
+      .table-scroll {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        margin: 1.5rem 0 2rem;
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-hairline);
+        border-radius: 8px;
+      }
+
+      .wiki-table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: left;
+        font-size: 0.9rem;
+        min-width: 540px;
+      }
+
+      .wiki-table th,
+      .wiki-table td {
+        padding: 0.85rem 1rem;
+        border-bottom: 1px solid var(--border-hairline);
+        vertical-align: top;
+      }
+
+      .wiki-table thead th {
+        background-color: var(--bg-elevated);
+        color: var(--text-primary);
+        font-weight: 600;
+        font-size: 0.8125rem;
+        letter-spacing: 0.02em;
+      }
+
+      .wiki-table tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      .wiki-table tbody tr:hover {
+        background-color: rgba(255, 255, 255, 0.02);
+      }
+
+      .col-date {
+        font-family: var(--font-mono);
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+        color: var(--accent-gold);
+        font-size: 0.84rem;
+      }
+
+      /* Superscript Footnotes & :target Highlight */
+      .cite-ref {
+        font-family: var(--font-mono);
+        font-size: 0.72em;
+        vertical-align: super;
+        margin-left: 1px;
+      }
+
+      .footnotes-list {
+        padding-left: 1.35rem;
+        margin: 1rem 0 0;
+        font-size: 0.875rem;
+        color: var(--text-muted);
+      }
+
+      .footnotes-list li {
+        padding: 0.45rem 0.6rem;
+        border-radius: 4px;
+        transition: background-color 200ms var(--ease-settle);
+        scroll-margin-top: 84px;
+      }
+
+      .footnotes-list li:target {
+        background-color: rgba(210, 174, 92, 0.12);
+        color: var(--text-primary);
+      }
+
+      /* Footer */
+      .wiki-footer {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 2rem 1.25rem 3rem;
+        border-top: 1px solid var(--border-hairline);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        font-size: 0.84rem;
+        color: var(--text-muted);
+      }
+
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.25rem;
+      }
+
+      .footer-links a {
+        color: var(--text-muted);
+        white-space: nowrap;
+      }
+
+      .footer-links a:hover {
+        color: var(--text-primary);
+      }
+
+      /* Tablet Breakpoint (>= 700px) */
+      @media (min-width: 700px) {
+        .header-inner {
+          padding: 0.75rem 2rem;
+        }
+
+        .wiki-container {
+          padding: 2.25rem 2rem 5rem;
+        }
+
+        .causes-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      /* Desktop Navigation Breakpoint (>= 920px) */
+      @media (min-width: 920px) {
+        .top-nav {
+          display: flex;
+        }
+      }
+
+      /* Full 3-Column Wiki Layout (>= 1120px) */
+      @media (min-width: 1120px) {
+        .wiki-container {
+          grid-template-columns: 240px minmax(0, 1fr) 330px;
+          grid-template-areas:
+            'toc head infobox'
+            'toc lead infobox'
+            'toc body infobox';
+          align-items: start;
+          column-gap: 2.5rem;
+          row-gap: 1.5rem;
+        }
+
+        .wiki-toc {
+          position: sticky;
+          top: 76px;
+          max-height: calc(100vh - 96px);
+          overflow-y: auto;
+          padding: 1rem 1rem 1.15rem;
+        }
+
+        .toc-header {
+          min-height: auto;
+          cursor: default;
+          font-size: 0.78rem;
+          letter-spacing: 0.06em;
+          text-transform: uppercase;
+          color: var(--text-muted);
+          padding-bottom: 0.5rem;
+        }
+
+        .toc-chevron {
+          display: none;
+        }
+
+        .toc-list {
+          display: block !important;
+          margin-top: 0.25rem;
+        }
+
+        .toc-list a {
+          min-height: 32px;
+          font-size: 0.825rem;
+          padding: 0.3rem 0.45rem;
+        }
+
+        .toc-sub a {
+          min-height: 28px;
+          font-size: 0.79rem;
+        }
+
+        .wiki-infobox {
+          position: sticky;
+          top: 76px;
+        }
+      }
+    </style>
+  </head>
+  <body id="top">
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#top" class="brand-wordmark">Tarixiy Ensiklopediya</a>
+
+        <nav class="top-nav" aria-label="Asosiy boʻlimlar">
+          <a href="#asosiy-sabablar">Asosiy sabablar</a>
+          <a href="#bosqichlar">Urush bosqichlari</a>
+          <a href="#xronologiya">Xronologiya</a>
+          <a href="#oqibatlar">Oqibatlar</a>
+        </nav>
+
+        <a href="#mundarija" class="header-cta">Mundarija</a>
+      </div>
+    </header>
+
+    <main class="wiki-container">
+      <header class="article-head">
+        <div class="article-meta">
+          <span>Jahon tarixi</span>
+          <span aria-hidden="true">·</span>
+          <span>XX asr mojarolari</span>
+          <span aria-hidden="true">·</span>
+          <span><span class="mono-num">1939–1945</span></span>
+          <span aria-hidden="true">·</span>
+          <span>Oʻqish vaqti: <span class="mono-num">8</span> daqiqa</span>
+        </div>
+        <h1 class="article-title">Ikkinchi jahon urushi va uning asosiy sabablari</h1>
+        <p class="article-subtitle">
+          Insoniyat tarixidagi eng yirik qurolli mojaro, uning Versal tizimidan boshlangan chuqur
+          siyosiy-iqtisodiy ildizlari hamda global tartibotni oʻzgartirgan hal qiluvchi voqealar.
+        </p>
+      </header>
+
+      <section class="article-lead" id="kirish" aria-label="Maqola kirishi">
+        <p class="drop-cap">
+          <strong>Ikkinchi jahon urushi</strong> (<span class="mono-num">1939</span>-yil
+          <span class="mono-num">1</span>-sentyabr — <span class="mono-num">1945</span>-yil
+          <span class="mono-num">2</span>-sentyabr) insoniyat tarixidagi eng keng koʻlamli va eng
+          qonli harbiy toʻqnashuv boʻlib, unda yer yuzidagi aksariyat davlatlar, jumladan barcha
+          buyuk qudratlar ikki qarama-qarshi harbiy-siyosiy blok — <strong>Ittifoqchilar</strong>
+          va <strong>Oʻq davlatlari</strong> tarkibida ishtirok etgan.<sup class="cite-ref"
+            ><a href="#manba-1">[1]</a></sup
+          >
+        </p>
+        <p>
+          Urush Yevropa, Osiyo, Afrika va Tinch okeani hududlarini qamrab olib, jami
+          <span class="mono-num">60</span> dan ortiq davlatni bevosita urush holatiga tortdi.
+          Tarixchilarning yakdil xulosasiga koʻra, bu fojea tasodifiy hodisa emas, balki Birinchi
+          jahon urushidan keyin shakllangan adolatsiz tinchlik tizimi, global iqtisodiy inqiroz,
+          totalitar mafkuralarning yuksalishi va Gʻarb demokratik davlatlarining sust diplomatik
+          qarshiligi natijasida pishib yetilgan tizimli boʻhronning oqibati edi.<sup
+            class="cite-ref"
+            ><a href="#manba-2">[2]</a></sup
+          >
+        </p>
+      </section>
+
+      <aside class="wiki-infobox" aria-label="Maqola maʼlumotlar jadvali">
+        <div class="infobox-title">
+          <h2>Ikkinchi jahon urushi</h2>
+          <div class="infobox-years">1939 — 1945</div>
+        </div>
+        <div class="media-frame infobox-media">
+          <img
+            src="/src/assets/images/ww2_archival_hero_1796277161972.jpg"
+            alt="1939-yilgi Yevropa diplomatik shtab xonasida xaritalar ustida muhokama jarayoni"
+            referrerpolicy="no-referrer"
+          />
+        </div>
+        <div class="infobox-caption">
+          Arxiv rekonstruksiyasi: 1939-yil kuzidagi Yevropa diplomatik inqirozi va strategik
+          chegaralar muhokamasi.
+        </div>
+        <dl class="infobox-list">
+          <div class="infobox-row">
+            <dt>Sana</dt>
+            <dd>
+              <span class="date-marker mono-num">1939-yil 1-sentyabr</span> —
+              <span class="mono-num">1945-yil 2-sentyabr</span>
+            </dd>
+          </div>
+          <div class="infobox-row">
+            <dt>Davomiyligi</dt>
+            <dd><span class="mono-num">6</span> yil, <span class="mono-num">1</span> kun</dd>
+          </div>
+          <div class="infobox-row">
+            <dt>Hudud</dt>
+            <dd>Yevropa, Tinch okeani, Osiyo, Afrika, Yaqin Sharq va okeanlar</dd>
+          </div>
+          <div class="infobox-row">
+            <dt>Bosh sabab</dt>
+            <dd>
+              Versal tizimidagi ziddiyatlar, Buyuk depressiya, fashizm ekspansiyasi va
+              tinchlantirish siyosati
+            </dd>
+          </div>
+          <div class="infobox-row">
+            <dt>Ittifoqchilar</dt>
+            <dd>SSSR, AQSH, Buyuk Britaniya, Fransiya, Xitoy va 40+ davlat</dd>
+          </div>
+          <div class="infobox-row">
+            <dt>Oʻq davlatlari</dt>
+            <dd>Germaniya, Yaponiya imperiyasi, Italiya qirolligi</dd>
+          </div>
+          <div class="infobox-row">
+            <dt>Qurbonlar</dt>
+            <dd>Taxminan <span class="mono-num">70–85 million</span> kishi</dd>
+          </div>
+          <div class="infobox-row">
+            <dt>Natija</dt>
+            <dd>Ittifoqchilar gʻalabasi, BMT tashkil topishi, Sovuq urush boshlanishi</dd>
+          </div>
+        </dl>
+      </aside>
+
+      <nav id="mundarija" class="wiki-toc" aria-label="Maqola mundarijasi">
+        <label for="toc-toggle" class="toc-header">
+          <span>Mundarija</span>
+          <span class="toc-chevron" aria-hidden="true">▾</span>
+        </label>
+        <input type="checkbox" id="toc-toggle" class="toc-checkbox" />
+        <ol class="toc-list">
+          <li>
+            <a href="#kirish"><span class="toc-num">0</span> Kirish</a>
+          </li>
+          <li>
+            <a href="#asosiy-sabablar"><span class="toc-num">1</span> Urushning asosiy sabablari</a>
+            <ol class="toc-sub">
+              <li>
+                <a href="#versal-shartnomasi"><span class="toc-num">1.1</span> Versal shartnomasi</a>
+              </li>
+              <li>
+                <a href="#buyuk-depressiya"><span class="toc-num">1.2</span> Buyuk depressiya</a>
+              </li>
+              <li>
+                <a href="#fashizm-ekspansiyasi"
+                  ><span class="toc-num">1.3</span> Fashizm va militarizm</a
+                >
+              </li>
+              <li>
+                <a href="#tinchlantirish-siyosati"
+                  ><span class="toc-num">1.4</span> Tinchlantirish siyosati</a
+                >
+              </li>
+              <li>
+                <a href="#molotov-ribbentrop"
+                  ><span class="toc-num">1.5</span> Molotov–Ribbentrop pakti</a
+                >
+              </li>
+            </ol>
+          </li>
+          <li>
+            <a href="#bosqichlar"><span class="toc-num">2</span> Boshlanishi va bosqichlari</a>
+          </li>
+          <li>
+            <a href="#ozbekiston-orni"><span class="toc-num">3</span> Oʻzbekistonning oʻrni</a>
+          </li>
+          <li>
+            <a href="#xronologiya"><span class="toc-num">4</span> Voqealar xronologiyasi</a>
+          </li>
+          <li>
+            <a href="#oqibatlar"><span class="toc-num">5</span> Urush oqibatlari</a>
+          </li>
+          <li>
+            <a href="#manbalar"><span class="toc-num">6</span> Manbalar va izohlar</a>
+          </li>
+        </ol>
+      </nav>
+
+      <div class="article-body">
+        <section class="wiki-section" id="asosiy-sabablar">
+          <h2>1. Urushning asosiy sabablari</h2>
+          <p>
+            Ikkinchi jahon urushini keltirib chiqargan omillar bir necha oʻn yillar davomida
+            shakllangan. Biror-bir yakka voqea urushga olib kelmagan; aksincha, beshta oʻzaro
+            bogʻliq tarixiy jarayon Yevropa va Osiyoda tinchlikni saqlash mexanizmlarini izdan
+            chiqargan.
+          </p>
+
+          <div class="causes-grid" aria-label="Asosiy sabablar qisqa jadvali">
+            <article class="cause-card">
+              <div class="cause-card-kicker">01 · 1919</div>
+              <h4>Versal shartnomasi ziddiyatlari</h4>
+              <p>
+                Germaniyaga yuklangan ogʻir tovon pullari, hududiy yoʻqotishlar va qurollanish
+                cheklovlari mamlakatda qasoskorlik (revanshizm) kayfiyatini kuchaytirdi.
+              </p>
+            </article>
+            <article class="cause-card">
+              <div class="cause-card-kicker">02 · 1929–1933</div>
+              <h4>Buyuk depressiya inqirozi</h4>
+              <p>
+                Jahon iqtisodiy inqirozi ishsizlik va qashshoqlikni keskin oshirib, radikal hamda
+                diktatura tuzumlarining hokimiyatga kelishiga zamin yaratdi.
+              </p>
+            </article>
+            <article class="cause-card">
+              <div class="cause-card-kicker">03 · 1922–1937</div>
+              <h4>Totalitar ekspansionizm</h4>
+              <p>
+                Germaniya, Italiya va Yaponiya «hayotiy makon» va yangi mustamlakalar egallash
+                maqsadida tajovuzkor tashqi siyosatga oʻtdi.
+              </p>
+            </article>
+            <article class="cause-card">
+              <div class="cause-card-kicker">04 · 1935–1939</div>
+              <h4>Tinchlantirish siyosatining barbod boʻlishi</h4>
+              <p>
+                Millatlar Ligasining ojizligi va Gʻarb davlatlarining yon bosishi tajovuzkor
+                davlatlar ishtahasini yanada kuchaytirdi.
+              </p>
+            </article>
+          </div>
+
+          <h3 id="versal-shartnomasi">1.1. Versal shartnomasi va «xoʻrlangan tinchlik» (1919)</h3>
+          <p>
+            Birinchi jahon urushi yakunida, <span class="mono-num">1919</span>-yil
+            <span class="mono-num">28</span>-iyunda imzolangan <strong>Versal shartnomasi</strong>
+            gʻolib davlatlar — Buyuk Britaniya, Fransiya va AQSH manfaatlarini koʻzlab,
+            magʻlub Germaniyaga nihoyatda ogʻir shartlar qoʻydi.<sup class="cite-ref"
+              ><a href="#manba-2">[2]</a></sup
+            >
+            Shartnomaning mashhur <span class="mono-num">231</span>-moddasiga koʻra, urushning
+            boshlanishida yakka aybdor deb Germaniya va uning ittifoqchilari topildi.
+          </p>
+          <ul>
+            <li>
+              <strong>Hududiy yoʻqotishlar:</strong> Germaniya oʻz hududining qariyb
+              <span class="mono-num">13%</span> qismini (Elzas-Lotaringiya, Poznan, Gʻarbiy
+              Prussiya va barcha dengizorti mustamlakalarini) boy berdi.
+            </li>
+            <li>
+              <strong>Iqtisodiy tovon (reparatsiya):</strong> <span class="mono-num">132</span>
+              milliard oltin marka miqdoridagi tovon mamlakat iqtisodiyotini uzoq yillar davomida
+              ogʻir ahvolda ushlab turdi.
+            </li>
+            <li>
+              <strong>Harbiy cheklovlar:</strong> Reyxsver qoʻshini soni
+              <span class="mono-num">100 000</span> askar bilan cheklandi, harbiy havo kuchlari va
+              suvosti kemalariga ega boʻlish taqiqlandi.
+            </li>
+          </ul>
+          <p>
+            Bu shartlar nemis jamiyatida chuqur norozilik va milliy kamsitilish hissini uygʻotdi.
+            Keyinchalik natsistlar targʻiboti ushbu norozilikdan demokratik Veymar Respublikasini
+            qulatish uchun mohirona foydalandi.
+          </p>
+
+          <figure class="wiki-figure">
+            <div class="media-frame">
+              <img
+                src="/src/assets/images/versailles_treaty_desk_1796277163513.jpg"
+                alt="1919-yilgi Versal tinchlik shartnomasi hujjati, qizil muhr va Yevropa xaritasining arxiv koʻrinishi"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <figcaption>
+              <span class="fig-index">1-rasm</span> — 1919-yilgi Versal tinchlik kelishuvi hujjatlari
+              va Yevropaning urushdan keyingi yangi siyosiy chegaralari.
+            </figcaption>
+          </figure>
+
+          <figure class="pull-quote">
+            <blockquote>
+              «Bu tinchlik shartnomasi emas; bu yigirma yillik sulh, xolos.»
+            </blockquote>
+            <figcaption>
+              — Marshal Ferdinand Fosh, Antanta qoʻshinlari bosh qoʻmondoni (<span class="mono-num"
+                >1919</span
+              >-yil)
+            </figcaption>
+          </figure>
+
+          <h3 id="buyuk-depressiya">1.2. Buyuk depressiya va global iqtisodiy inqiroz</h3>
+          <p>
+            <span class="mono-num">1929</span>-yil oktyabr oyida AQSH fond birjasining qulashi
+            ortidan boshlangan <strong>Buyuk depressiya</strong> butun dunyo iqtisodiyotini falaj
+            holatga keltirdi. Tashqi kreditlarga qaram boʻlgan Germaniyada sanoat ishlab
+            chiqarishi ikki barobarga kamaydi, <span class="mono-num">1932</span>-yilga kelib esa
+            ishsizlar soni <span class="mono-num">6 million</span> kishidan oshib ketdi.<sup
+              class="cite-ref"
+              ><a href="#manba-3">[3]</a></sup
+            >
+          </p>
+          <p>
+            Iqtisodiy umidsizlik demokratik partiyalarga boʻlgan ishonchni yoʻqqa chiqardi. Saylovchilar
+            mamlakatni inqirozdan tezkor olib chiqish va «tartib oʻrnatish»ni vaʼda qilgan radikal
+            siyosiy kuchlarga moyillik bildira boshladi. Aynan shu muhitda
+            <span class="mono-num">1933</span>-yil yanvar oyida Adolf Gitler Germaniya kansleri
+            etib tayinlandi.
+          </p>
+
+          <h3 id="fashizm-ekspansiyasi">1.3. Fashizm, natsizm va Yaponiya militarizmi</h3>
+          <p>
+            XX asrning <span class="mono-num">20–30</span>-yillarida uchta yirik davlatda tajovuzkor
+            mafkura va harbiy ekspansiya davlat siyosati darajasiga koʻtarildi:
+          </p>
+          <ul>
+            <li>
+              <strong>Fashistlar Germaniyasi:</strong> Natsistlar «Lebensraum» (hayotiy makon)
+              nazariyasini ilgari surib, Sharqiy Yevropa yerlarini bosib olish va Versal
+              cheklovlarini bekor qilishni bosh maqsad qilib qoʻydi.
+            </li>
+            <li>
+              <strong>Italiya qirolligi:</strong> Benito Mussolini boshchiligidagi fashistik tuzum
+              Oʻrta yer dengizi va Afrikada «Yangi Rim imperiyasi»ni tiklashga urinib,
+              <span class="mono-num">1935</span>-yilda Habashistonga (Efiopiya) bostirib kirdi.
+            </li>
+            <li>
+              <strong>Yaponiya imperiyasi:</strong> Xomashyo va bozorlarga muhtoj boʻlgan Yaponiya
+              harbiy doiralari <span class="mono-num">1931</span>-yilda Manjuriyani,
+              <span class="mono-num">1937</span>-yilda esa Xitoyning yirik hududlarini ishgʻol
+              qildi.<sup class="cite-ref"><a href="#manba-1">[1]</a></sup>
+            </li>
+          </ul>
+
+          <h3 id="tinchlantirish-siyosati">
+            1.4. Millatlar Ligasining ojizligi va «Tinchlantirish siyosati»
+          </h3>
+          <p>
+            Birinchi jahon urushidan keyin tinchlikni saqlash uchun tuzilgan
+            <strong>Millatlar Ligasi</strong> oʻzining harbiy kuchiga ega emas edi va aʼzo
+            davlatlar oʻrtasidagi yakdillik yetishmasligi tufayli tajovuzkorlarni toʻxtata olmadi.
+            Buyuk Britaniya va Fransiya esa yangi katta urushdan qochish umidida
+            <strong>«Tinchlantirish siyosati»</strong> (Appeasement)ni olib bordi.<sup
+              class="cite-ref"
+              ><a href="#manba-3">[3]</a></sup
+            >
+          </p>
+          <p>
+            Gʻarb davlatlari Gitlerning <span class="mono-num">1936</span>-yilda Reyn hududiga
+            qoʻshin kiritishi va <span class="mono-num">1938</span>-yil mart oyida Avstriyani
+            qoʻshib olishi (Anshlyus)ga amaliy chora koʻrmadi. Eng yuqori nuqta
+            <span class="mono-num">1938</span>-yil <span class="mono-num">30</span>-sentyabrda
+            imzolangan <strong>Myunxen kelishuvi</strong> boʻldi: unda Buyuk Britaniya va Fransiya
+            Chexoslovakiyaning Sudet viloyatini Germaniyaga topshirishga rozilik berdi. Biroq
+            <span class="mono-num">1939</span>-yil mart oyida Germaniya butun Chexoslovakiyani
+            egallab, tinchlantirish siyosatining mutlaqo samarasiz ekanini isbotladi.
+          </p>
+
+          <h3 id="molotov-ribbentrop">1.5. Molotov–Ribbentrop pakti (1939-yil 23-avgust)</h3>
+          <p>
+            Urush arafasida diplomatiyadagi hal qiluvchi burilish <span class="mono-num">1939</span>-yil
+            <span class="mono-num">23</span>-avgustda Moskvada Sovet Ittifoqi va Germaniya
+            oʻrtasida imzolangan <strong>Hujum qilmaslik toʻgʻrisidagi shartnoma</strong> boʻldi.
+            Rasmiy hujjatga ilova qilingan maxfiy protokolda ikki davlat Sharqiy Yevropani (Polsha,
+            Boltiqboʻyi davlatlari, Finlyandiya va Bessarabiya) oʻzaro taʼsir doiralariga boʻlib
+            oldi.<sup class="cite-ref"><a href="#manba-4">[4]</a></sup>
+          </p>
+          <p>
+            Ushbu kelishuv Germaniyani ikki frontda urush olib borish xavfidan vaqtincha xalos qildi
+            va oradan bir hafta oʻtgach Polshaga hujum boshlash uchun oxirgi diplomatik toʻsiqni
+            olib tashladi.
+          </p>
+        </section>
+
+        <section class="wiki-section" id="bosqichlar">
+          <h2>2. Urushning boshlanishi va asosiy bosqichlari</h2>
+          <p>
+            <span class="date-marker mono-num">1939-yil 1-sentyabr</span> kuni tongda Germaniya
+            vermaxti Polsha chegarasini kesib oʻtdi. Ikki kundan soʻng,
+            <span class="mono-num">3</span>-sentyabrda Buyuk Britaniya va Fransiya Polsha bilan
+            tuzilgan ittifoqchilik majburiyatlariga koʻra Germaniyaga urush eʼlon qildi. Shunday
+            qilib, Yevropada keng koʻlamli harbiy harakatlar boshlandi.
+          </p>
+          <p>
+            Harbiy tarixchilar urushning kechishini uchta yirik strategik davrga ajratadilar:
+          </p>
+          <ul>
+            <li>
+              <strong>Birinchi davr (<span class="mono-num">1939–1941</span>):</strong> Germaniya
+              «yashin tezligidagi urush» (Blitskrig) taktikasi bilan Daniya, Norvegiya, Niderlandiya,
+              Belgiya va Fransiyani (<span class="mono-num">1940</span>-yil iyun) egalladi.
+              <span class="mono-num">1941</span>-yil <span class="mono-num">22</span>-iyunda
+              Germaniya SSSRga hujum qildi («Barbarossa» rejasi), <span class="mono-num">7</span>-dekabrda
+              esa Yaponiya AQSHning Pearl-Harbor harbiy-dengiz bazasiga zarba berdi.
+            </li>
+            <li>
+              <strong>Tub burilish davri (<span class="mono-num">1942–1943</span>):</strong>
+              Tinch okeanidagi Miduey jangi (<span class="mono-num">1942</span>-yil iyun), Shimoliy
+              Afrikadagi El-Alameyn gʻalabasi hamda Sharqiy frontdagi
+              <strong>Stalingrad</strong> va <strong>Kursk</strong> janglari strategik
+              tashabbusni butunlay Ittifoqchilar qoʻliga oʻtkazdi.
+            </li>
+            <li>
+              <strong>Yakuniy davr (<span class="mono-num">1944–1945</span>):</strong>
+              <span class="mono-num">1944</span>-yil <span class="mono-num">6</span>-iyunda
+              Normandiyada ikkinchi frontning ochilishi (D-Day) va Sharqiy frontdagi yirik
+              hujumlar Germaniyani toʻliq taslim boʻlishiga (<span class="mono-num">1945</span>-yil
+              <span class="mono-num">8</span>-may) olib keldi. <span class="mono-num">1945</span>-yil
+              <span class="mono-num">2</span>-sentyabrda Yaponiya taslim boʻlish aktini imzolashi
+              bilan urush rasman yakunlandi.
+            </li>
+          </ul>
+
+          <figure class="wiki-figure">
+            <div class="media-frame">
+              <img
+                src="/src/assets/images/europe_1939_mobilization_1796277163047.jpg"
+                alt="1940-yillar boshida Yevropa temir yoʻl vokzalida safarbarlik va harbiy yuk tashish jarayoni"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <figcaption>
+              <span class="fig-index">2-rasm</span> — Yevropa temir yoʻl tarmoqlarida harbiy
+              safarbarlik va front taʼminoti harakati (<span class="mono-num">1939–1941</span>).
+            </figcaption>
+          </figure>
+        </section>
+
+        <section class="wiki-section" id="ozbekiston-orni">
+          <h2>3. Oʻzbekistonning urushdagi oʻrni</h2>
+          <p>
+            Urush yillarida Oʻzbekiston front chizigʻidan uzoqda joylashgan boʻlsa-da, gʻalabani
+            taʼminlashda strategik ahamiyatga ega tayanch markazlardan biriga aylandi. Respublika
+            aholisi ham jang maydonlarida, ham front ortidagi mehnat jabhasida beqiyos hissa
+            qoʻshdi.<sup class="cite-ref"><a href="#manba-4">[4]</a></sup>
+          </p>
+          <ul>
+            <li>
+              <strong>Frontga safarbarlik:</strong> Oʻzbekistondan
+              <span class="mono-num">1,5 million</span>dan ortiq kishi frontga joʻnab ketdi,
+              ulardan qariyb <span class="mono-num">500 ming</span>ga yaqin vatandoshlarimiz jang
+              maydonlarida halok boʻldi yoki bedarak yoʻqoldi.
+            </li>
+            <li>
+              <strong>Sanoat va evakuatsiya:</strong> Urush hududlaridan Oʻzbekistonga
+              <span class="mono-num">100</span> dan ortiq yirik sanoat korxonasi koʻchirib
+              keltirilib, qisqa muddatda harbiy mahsulotlar ishlab chiqarish yoʻlga qoʻyildi.
+            </li>
+            <li>
+              <strong>Insonparvarlik bagʻrikengligi:</strong> Respublika front hududlaridan
+              evakuatsiya qilingan <span class="mono-num">1 million</span>dan ziyod kishini,
+              jumladan <span class="mono-num">200 ming</span>dan ortiq yetim bolalarni qabul
+              qilib, ularga boshpana va gʻamxoʻrlik koʻrsatdi.
+            </li>
+          </ul>
+        </section>
+
+        <section class="wiki-section" id="xronologiya">
+          <h2>4. Asosiy voqealar xronologiyasi</h2>
+          <p>
+            Quyidagi jadvalda urushning kelib chiqishiga sabab boʻlgan asosiy diplomatik voqealar
+            hamda hal qiluvchi harbiy sanalar ketma-ketligi keltirilgan.
+          </p>
+          <div class="table-scroll">
+            <table class="wiki-table">
+              <thead>
+                <tr>
+                  <th scope="col">Sana</th>
+                  <th scope="col">Voqea</th>
+                  <th scope="col">Tarixiy ahamiyati</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-date">1919-yil 28-iyun</td>
+                  <td>Versal shartnomasi imzolanishi</td>
+                  <td>Germaniyaga ogʻir tovon va harbiy cheklovlar qoʻyildi.</td>
+                </tr>
+                <tr>
+                  <td class="col-date">1929-yil oktyabr</td>
+                  <td>Buyuk depressiyaning boshlanishi</td>
+                  <td>Global iqtisodiy inqiroz ekstremistik kuchlarni hokimiyatga olib keldi.</td>
+                </tr>
+                <tr>
+                  <td class="col-date">1933-yil 30-yanvar</td>
+                  <td>Adolf Gitlerning kansler boʻlishi</td>
+                  <td>Germaniyada natsistlar diktaturasi va qurollanish poygasi boshlandi.</td>
+                </tr>
+                <tr>
+                  <td class="col-date">1938-yil 30-sentyabr</td>
+                  <td>Myunxen kelishuvi</td>
+                  <td>Tinchlantirish siyosati doirasida Sudet viloyati Germaniyaga berildi.</td>
+                </tr>
+                <tr>
+                  <td class="col-date">1939-yil 23-avgust</td>
+                  <td>Molotov–Ribbentrop pakti</td>
+                  <td>Sharqiy Yevropa taʼsir doiralariga boʻlindi; urush oldi toʻsiq olib tashlandi.</td>
+                </tr>
+                <tr>
+                  <td class="col-date">1939-yil 1-sentyabr</td>
+                  <td>Polshaga hujum</td>
+                  <td>Yevropada Ikkinchi jahon urushi rasman boshlandi.</td>
+                </tr>
+                <tr>
+                  <td class="col-date">1941-yil 22-iyun</td>
+                  <td>«Barbarossa» rejasi</td>
+                  <td>Germaniya Sovet Ittifoqiga hujum boshladi; Sharqiy front ochildi.</td>
+                </tr>
+                <tr>
+                  <td class="col-date">1941-yil 7-dekabr</td>
+                  <td>Pearl-Harborga hujum</td>
+                  <td>AQSH urushga rasman qoʻshildi va mojaro toʻliq global tus oldi.</td>
+                </tr>
+                <tr>
+                  <td class="col-date">1942–1943</td>
+                  <td>Stalingrad va Kursk janglari</td>
+                  <td>Urushda tub burilish yasaldi; Germaniya strategik chekinishga oʻtdi.</td>
+                </tr>
+                <tr>
+                  <td class="col-date">1945-yil 8-may / 2-sentyabr</td>
+                  <td>Germaniya va Yaponiyaning taslim boʻlishi</td>
+                  <td>Yevropa va Tinch okeanida urush toʻliq yakunlandi.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="wiki-section" id="oqibatlar">
+          <h2>5. Urush yakunlari va global oqibatlari</h2>
+          <p>
+            Ikkinchi jahon urushi dunyo siyosiy xaritasini tubdan qayta chizib chiqdi va XX
+            asrning ikkinchi yarmidagi xalqaro munosabatlar tizimini belgilab berdi.
+          </p>
+          <ul>
+            <li>
+              <strong>Insoniy va moddiy yoʻqotishlar:</strong> Umumiy qurbonlar soni
+              <span class="mono-num">70–85 million</span> kishini tashkil etdi; ularning katta
+              qismini tinch aholi vakillari tashkil qilgan. Yevropa va Osiyodagi minglab shaharlar
+              vayron boʻldi.
+            </li>
+            <li>
+              <strong>Birlashgan Millatlar Tashkiloti (BMT):</strong> Kelajakdagi global urushlarning
+              oldini olish maqsadida <span class="mono-num">1945</span>-yil oktyabr oyida
+              Millatlar Ligasining oʻrniga BMT tashkil etildi.
+            </li>
+            <li>
+              <strong>Ikki qutbli dunyo va Sovuq urush:</strong> Gʻarb davlatlari (AQSH boshchiligida)
+              hamda Sovet Ittifoqi oʻrtasidagi mafkuraviy qarama-qarshilik qirq yildan ortiq davom
+              etgan Sovuq urushga olib keldi.
+            </li>
+            <li>
+              <strong>Mustamlakachilik tizimining yemirilishi:</strong> Yevropa imperiyalarining
+              zaiflashuvi Osiyo va Afrikadagi oʻnlab xalqlarning mustaqillikka erishish jarayonini
+              tezlashtirdi.
+            </li>
+          </ul>
+        </section>
+
+        <section class="wiki-section" id="manbalar">
+          <h2>6. Manbalar va izohlar</h2>
+          <ol class="footnotes-list">
+            <li id="manba-1">
+              Weinberg, Gerhard L. <em>A World at Arms: A Global History of World War II</em>.
+              Cambridge University Press, 2005.
+            </li>
+            <li id="manba-2">
+              MacMillan, Margaret. <em>Paris 1919: Six Months That Changed the World</em>. Random
+              House, 2002 (Versal tinchlik konferensiyasi va uning oqibatlari tahlili).
+            </li>
+            <li id="manba-3">
+              Overy, Richard. <em>The Origins of the Second World War</em>. Routledge, 2017 (Buyuk
+              depressiya va tinchlantirish siyosati boʻyicha tadqiqot).
+            </li>
+            <li id="manba-4">
+              Oʻzbekiston tarixi: Ikkinchi jahon urushi yillarida Oʻzbekiston (1941–1945).
+              Oʻzbekiston Respublikasi Fanlar akademiyasi Tarix instituti nashrlari.
+            </li>
+          </ol>
+        </section>
+      </div>
+    </main>
+
+    <footer class="wiki-footer">
+      <div>Tarixiy Ensiklopediya · Oʻzbek tilidagi ochiq tarixiy maʼlumotnoma</div>
+      <div class="footer-links">
+        <a href="#top">Yuqoriga qaytish</a>
+        <a href="#asosiy-sabablar">Asosiy sabablar</a>
+        <a href="#xronologiya">Xronologiya</a>
+        <a href="#manbalar">Manbalar</a>
+      </div>
+    </footer>
+  </body>
+</html>
+<!---img -->
